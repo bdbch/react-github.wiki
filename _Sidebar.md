@@ -2,9 +2,7 @@
 
 - [Home](https://github.com/bdbch/react-github/wiki)
 
------
-
-### Hooks
+## Hooks
 
 #### User hooks
 - [useUser](https://github.com/bdbch/react-github/wiki/useUser)
