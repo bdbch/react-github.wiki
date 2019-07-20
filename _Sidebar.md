@@ -1,8 +1,10 @@
-#### Introduction
+## Introduction
 
 - [Home](https://github.com/bdbch/react-github/wiki)
 
 -----
+
+## Hooks
 
 #### User hooks
 - [useUser](https://github.com/bdbch/react-github/wiki/useUser)
